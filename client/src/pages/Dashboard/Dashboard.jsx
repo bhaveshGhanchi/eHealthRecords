@@ -231,9 +231,9 @@ console.log(chart);
             <AppNewsUpdate
               title="News Update"
               list={[...Array(5)].map((_, index) => ({
-                id: faker.datatype.uuid(),
-                title: faker.name.jobTitle(),
-                description: faker.name.jobTitle(),
+                id: faker.string.uuid(),
+                title: faker.person.jobTitle(),
+                description: faker.person.jobTitle(),
                 image: `/assets/images/covers/cover_${index + 1}.jpg`,
                 postedAt: faker.date.recent(),
               }))}
@@ -244,7 +244,7 @@ console.log(chart);
             <AppOrderTimeline
               title="Order Timeline"
               list={[...Array(5)].map((_, index) => ({
-                id: faker.datatype.uuid(),
+                id: faker.string.uuid(),
                 title: [
                   '1983, orders, $4220',
                   '12 Invoices have been paid',
