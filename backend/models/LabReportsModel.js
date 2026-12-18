@@ -3,7 +3,7 @@ const Schema = mongoose.Schema;
 
 
 //Creating Lab Reports Schema 
-const UserDataModel = new Schema({
+const LabReportsModel = new Schema({
     user: {
         type: mongoose.Schema.Types.ObjectId,
         ref: "UserAuth",
