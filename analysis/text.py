@@ -1,3 +1,4 @@
+import os
 from flask import Flask,jsonify
 from pymongo import MongoClient
 import pandas as pd
@@ -9,7 +10,7 @@ from nltk.tokenize import word_tokenize
 import spacy
 #import scispacy
 
-client=MongoClient("mongodb+srv://test:test@cluster0.mbaqegg.mongodb.net/?retryWrites=true&w=majority")
+client=MongoClient(os.environ["MONGO_URI"])
 db=client["EHR"]
 userData=db["userdatas"]
 data = list(userData.find())

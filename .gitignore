@@ -102,3 +102,9 @@ dist
 
 # TernJS port file
 .tern-port
+
+# Secrets
+.env
+.env.*
+*firebase-adminsdk*.json
+serviceAccount*.json

@@ -54,7 +54,7 @@ export default function AddReport(props) {
 
 
 
-            const response = await fetch('https://vision.googleapis.com/v1/images:annotate?key=AIzaSyAL29aOJgF6S5386W-usz9_Be9jPk0J8yE', {
+            const response = await fetch(`https://vision.googleapis.com/v1/images:annotate?key=${process.env.REACT_APP_VISION_API_KEY}`, {
                 method: 'POST',
                 body: JSON.stringify(
 
