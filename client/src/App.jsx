@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Route, Routes, Redirect } from 'react-router-dom';
+import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import './App.css';
 import { useReducer, useState, useEffect } from 'react';
 import { Provider } from './pages/Store/Context';
